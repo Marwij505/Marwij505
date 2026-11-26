@@ -1,75 +1,54 @@
-# Profile setup & maintenance
+# GitHub profile setup & maintenance
 
-## Display this README on your GitHub profile
+## 1. Apply the revision
 
-GitHub displays a profile README only when a **public repository has the same name as your username** and contains a non-empty `README.md` in its root.
+The supplied original checkout already has `origin` set to `https://github.com/Marwij505/Marwij505.git` and branch `main`.
 
-Your profile repository must therefore be **Marwij505/Marwij505**. This checkout currently points to **Marwij505/MarWij_Github_Profile**, which does not activate the profile README.
+1. Extract the archive into a temporary folder.
+2. Copy all files and folders inside it into the existing local `Marwij505` profile repository. Merge folders and replace matching files. Preserve the original `.git` directory. Do not copy these files into the portfolio repository.
+3. Open `README.md` in VS Code and use Ctrl+Shift+V to preview the Markdown. Theme switching and SVG motion may differ from GitHub itself.
+4. In the repository terminal, run:
 
-Choose one approach:
-
-1. Rename the current GitHub repository to `Marwij505` in its repository settings, then update the local remote:
-
-   ```sh
-   git remote set-url origin https://github.com/Marwij505/Marwij505.git
-   ```
-
-2. Keep this repository as the source and create a separate public repository named `Marwij505`. Copy `README.md` and the entire `assets/` directory into that repository's root.
-
-Commit and push the profile files to the chosen repository's default branch. Open [your GitHub profile](https://github.com/Marwij505) and verify the banner, project links, light/dark appearance, and contact links.
-
-No website hosting, API tokens, scheduled workflows, or external image services are needed.
-
-Reference: [GitHub's profile README requirements](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
-
-## Suggested sidebar profile
-
-The README does not change GitHub's sidebar fields. In **Edit profile**, use:
-
-- **Name:** Marcell Juniar Wijaya
-- **Bio:** Informatics student exploring software engineering, applications, data, and IT. Building practical solutions with curiosity and continuous learning.
-- **Location:** Bekasi, Indonesia
-- **Website:** https://marwij505.github.io/
-- **LinkedIn:** https://www.linkedin.com/in/marcell-wijaya/
-
-Suggested pinned repositories, in order:
-
-1. `bakery_store` — business operations and relational data.
-2. `help_desk` — information systems and educational support.
-3. `task_management_laravel` — workflows and application structure.
-4. `marcell-wijaya_kelompok-5_kh002` — Flutter and Dart coursework.
-
-## Design & motion
-
-- Native Markdown and simple HTML keep the text selectable and the links accessible.
-- Local SVG banners provide light and dark versions, with slow orbit, line movement, and opacity transitions.
-- No JavaScript, embedded website, or page-level CSS is required. GitHub sanitizes README HTML, so website-style hover/scroll transitions are not part of this design.
-- Reduced-motion picture sources and an SVG media query provide a static experience where the viewer supports those preferences.
-- If you want static banners for everyone, change the two animated image references in the README to their `-static.svg` equivalents.
-- Theme selection follows the viewer's supported color-scheme preference. Verify it on GitHub after publishing, particularly when the site theme differs from the operating-system theme.
-- The banner is decorative: your name, background, project descriptions, and contact information remain readable in the README without images.
-
-## Update the assets
-
-Edit `scripts/build_assets.py`, then regenerate the four SVGs:
-
-```sh
-python scripts/build_assets.py
+```powershell
+git status
+git remote -v
+git branch --show-current
+git add README.md SETUP.md .gitignore scripts/build_assets.py assets/
+git diff --cached --stat
+git commit -m "Redesign GitHub profile and align with portfolio"
+git push origin main
 ```
 
-The generator uses only Python's standard library. Commit the generated SVGs along with the script so GitHub can display them directly.
+Inspect the staged changes before committing. If you have unrelated edits, stage only the intended paths. Open https://github.com/Marwij505 and verify links, icons, covers, the banner, light/dark themes, and mobile layout.
 
-The README image URLs include a version parameter (currently `?v=2`). After changing a banner, increment this value on all four image references and commit the README alongside the assets. This gives the updated images new URLs when a browser or image cache still serves the previous version.
+The profile README uses GitHub's special public repository named `Marwij505`. No hosting, database, JavaScript, API keys, or package installation is needed.
 
-## Content grounding
+## 2. Suggested sidebar profile
 
-The project descriptions were checked against public repository READMEs and source structure on October 11, 2026:
+The README cannot update sidebar settings. In GitHub **Edit profile**, use:
 
-- [Bakery Store](https://github.com/Marwij505/bakery_store): Flask, MySQL, product management, and management roles.
-- [Compass Campus](https://github.com/Marwij505/help_desk): educational help desk; explicitly in development.
-- [Flowlist](https://github.com/Marwij505/task_management_laravel): Laravel task management, calendar, statistics, profiles, and MySQL.
-- [Mobile coursework](https://github.com/Marwij505/marcell-wijaya_kelompok-5_kh002): Flutter/Dart layouts, profile cards, themes, and reusable widgets.
+- Name: Marcell Juniar Wijaya
+- Bio: `Informatics Student | Full-Stack Generalist & Data Enthusiast | Software Engineering, Web & Mobile Apps, Data & Databases`
+- Location: Bekasi, Indonesia
+- Website: https://marwij505.github.io/
+- LinkedIn: https://www.linkedin.com/in/marcell-wijaya/
 
-Broader software engineering, data analysis, automation, and IT work are described as interests or learning directions, not employment history or professional certifications. No unverified project metrics are displayed.
+Suggested pinned repositories: `campus_app`, `task_management_laravel`, `help_desk`, `bakery_store`, and `marcell-wijaya_kelompok-5_kh002`. Pin manually from the profile. The suggested order emphasizes the current mobile project without implying it is complete.
 
-`campus_app` was visible in the supplied screenshot but unavailable through the connected GitHub repository API. It is not included in the public project selection. `Simple_radar` was not selected because its inspected implementation file was empty.
+## 3. Maintain the artwork
+
+The four banner versions support light/dark color-scheme preferences and reduced motion, where supported by the viewer. Each banner has its own high-contrast palette. GitHub may use different theme preferences from the operating system. Check the live profile. If you prefer no motion, change the animated references to their `-static.svg` counterparts.
+
+The 14 original technology SVG logos are in `assets/icons/`. The displayed copies in `assets/icons/display/` use neutral backing tiles for legibility on both themes. Three project screenshots were resized from the supplied portfolio; the two mobile covers are intentionally not screenshots. No third-party image API is required at display time.
+
+Edit `scripts/build_assets.py` and run `python scripts/build_assets.py` to regenerate banners, tiles and covers. The script uses only the Python standard library. Commit the generated SVGs with the script. Increase `?v=3` in README banner references when changing them to help avoid stale caches.
+
+## 4. Keep profile and portfolio in sync
+
+Content is based on the supplied current portfolio HTML, including its project descriptions, GitHub links, academic information, and status labels. The profile keeps all 14 technologies together and distinguishes ongoing coursework and the SIS project from completed work. The planned AI integration is not represented as a delivered feature. Update semester, GPA and project status when they change; verify the portfolio CV link is accessible on the published website.
+
+Technology logos remain the property of their respective owners. Original icon files are copied from the supplied portfolio; the source is not independently re-licensed by this project.
+
+## 5. Publish safely
+
+Before promoting public repositories, confirm there are no API secrets, private student records, or sensitive test data in the linked projects or screenshots. This revision does not audit the source code of the linked projects, change repository visibility, or push anything to GitHub.

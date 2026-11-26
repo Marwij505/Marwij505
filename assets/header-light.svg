@@ -1,56 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
   <title id="title">Turning curiosity into practical solutions</title>
-  <desc id="desc">Marcell Juniar Wijaya. Software, applications, and data. A geometric network connects a central monogram with three technical disciplines.</desc>
+  <desc id="desc">Marcell Juniar Wijaya, Informatics Student, Full-Stack Generalist and Data Enthusiast. Four connected technical disciplines: software, applications, data, and web.</desc>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c5d8dc" stroke-width=".7" opacity=".4"/></pattern>
-    <linearGradient id="edge"><stop stop-color="#087e70"/><stop offset="1" stop-color="#8b6632"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8faff"/><stop offset="1" stop-color="#e7efff"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#5b9dff"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a6bbde" stroke-width=".6" opacity=".24"/></pattern>
   </defs>
-  <style>
-    text { font-family: 'Segoe UI', Arial, sans-serif; }
-    .mono { font-family: Consolas, 'Courier New', monospace; }
-    
-      .signal { stroke-dasharray: 14 240; animation: travel 12s linear infinite; }
-      .halo { transform-origin: 776px 176px; animation: orbit 32s linear infinite; }
-      .glow { animation: breathe 8s ease-in-out infinite; }
-      @keyframes travel { to { stroke-dashoffset: -508; } }
-      @keyframes orbit { to { transform: rotate(360deg); } }
-      @keyframes breathe { 0%,100% { opacity: .35; } 50% { opacity: .9; } }
-      @media (prefers-reduced-motion: reduce) {
-        .signal, .halo, .glow { animation: none !important; }
-      }
-    
-  </style>
-  <rect x="1" y="1" width="998" height="358" rx="20" fill="#edf5f5" stroke="#c5d8dc"/>
-  <rect x="594" y="16" width="388" height="328" rx="14" fill="url(#grid)"/>
-  <path d="M42 1H380" stroke="url(#edge)" stroke-width="3"/>
-  <circle cx="48" cy="51" r="4" fill="#087e70"/>
-  <text x="64" y="57" font-size="17" letter-spacing="2" fill="#4c6575" class="mono">MARCELL JUNIAR WIJAYA</text>
-  <text x="44" y="130" font-size="56" font-weight="650" letter-spacing="-2" fill="#152c3b">Turning curiosity</text>
-  <text x="44" y="196" font-size="56" font-weight="650" letter-spacing="-2" fill="#152c3b">into practical</text>
-  <text x="44" y="262" font-size="56" font-weight="650" letter-spacing="-2" fill="#087e70">solutions.</text>
-  <text x="46" y="316" font-size="18" fill="#4c6575">SOFTWARE / APPLICATIONS / DATA</text>
-  <g fill="none" stroke="#c5d8dc" stroke-width="1.5">
-    <circle cx="776" cy="176" r="102"/>
-    <circle cx="776" cy="176" r="73" stroke-dasharray="2 8"/>
-    <path d="M776 68V130 M730 197L673 239 M822 197L879 239"/>
+  <style>text {font-family: 'Segoe UI',Arial,sans-serif;} .mono {font-family: Consolas,monospace;} 
+      .orbit { transform-origin: 780px 163px; animation: spin 28s linear infinite; }
+      .pulse { animation: pulse 5s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .orbit, .pulse { animation: none !important; } }
+    </style>
+  <rect x="1" y="1" width="998" height="338" rx="22" fill="url(#bg)" stroke="#c7d8f3" stroke-width="2"/>
+  <rect x="605" y="15" width="380" height="310" rx="17" fill="url(#grid)"/>
+  <path d="M30 2H365" stroke="#1d56d8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="34" y="28" width="43" height="43" rx="12" fill="url(#blue)"/>
+  <text x="55.5" y="56" font-size="19" font-weight="800" text-anchor="middle" fill="#ffffff">MJ</text>
+  <text x="91" y="55" fill="#435a7b" font-size="17" font-weight="600" letter-spacing="1.1">MARCELL JUNIAR WIJAYA</text>
+  <text x="34" y="129" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#10203a">Turning curiosity</text>
+  <text x="34" y="186" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#10203a">into practical</text>
+  <text x="34" y="243" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#1d56d8">solutions.</text>
+  <text x="37" y="276" font-size="19" font-weight="600" fill="#435a7b">Full-Stack Generalist &amp; Data Enthusiast</text>
+  <circle cx="43" cy="307" r="5" fill="#22c55e"/><circle class="pulse" cx="43" cy="307" r="9" fill="none" stroke="#22c55e" opacity=".6"/>
+  <text x="58" y="313" font-size="15" fill="#435a7b">Open to internship opportunities</text>
+  <!-- Four disciplines connect to a central monogram. -->
+  <g fill="none" stroke="#c7d8f3" stroke-width="1.5"><circle cx="780" cy="163" r="107"/><circle cx="780" cy="163" r="80" stroke-dasharray="2 6"/>
+    <path d="M780 65V114 M674 163H731 M829 163H886 M780 212V261" stroke="#1d56d8" opacity=".7"/>
   </g>
-  <g class="halo" fill="none" stroke="#087e70" opacity=".55">
-    <circle cx="776" cy="176" r="102" stroke-dasharray="45 596" stroke-width="2"/>
-    <circle cx="878" cy="176" r="4" fill="#087e70" stroke="#edf5f5" stroke-width="2"/>
-  </g>
-  <path class="signal" d="M776 68V130 M730 197L673 239 M822 197L879 239" fill="none" stroke="#087e70" stroke-width="2"/>
-  <rect x="730" y="130" width="92" height="92" rx="24" fill="#e2eeee" stroke="#087e70" stroke-width="1.5"/>
-  <text x="776" y="189" text-anchor="middle" font-size="34" font-weight="600" letter-spacing="-2" fill="#152c3b">MW</text>
-  <g fill="#edf5f5" stroke="#c5d8dc">
-    <rect x="717" y="40" width="118" height="34" rx="17"/>
-    <rect x="614" y="237" width="118" height="34" rx="17"/>
-    <rect x="820" y="237" width="118" height="34" rx="17"/>
-  </g>
-  <g class="mono" fill="#4c6575" font-size="13" text-anchor="middle" letter-spacing="1">
-    <text x="776" y="62">SOFTWARE</text>
-    <text x="673" y="259">APPS</text>
-    <text x="879" y="259">DATA</text>
-  </g>
-  <circle class="glow" cx="928" cy="87" r="3" fill="#8b6632"/>
-  <path d="M612 99H622 M617 94V104 M917 310H927 M922 305V315" stroke="#4c6575" opacity=".6"/>
+  <g class="orbit" fill="none" stroke="#1d56d8" opacity=".8"><circle cx="780" cy="163" r="107" stroke-dasharray="46 626" stroke-width="3"/><circle cx="887" cy="163" r="4" fill="#1d56d8"/></g>
+  <rect x="731" y="114" width="98" height="98" rx="24" fill="url(#blue)" stroke="#1d56d8"/>
+  <text x="780" y="176" text-anchor="middle" font-size="39" font-weight="750" fill="#fff">MJ</text>
+  <g fill="#ffffff" stroke="#c7d8f3" stroke-width="1.5"><rect x="719" y="33" width="122" height="32" rx="16"/><rect x="600" y="147" width="114" height="32" rx="16"/><rect x="846" y="147" width="122" height="32" rx="16"/><rect x="719" y="261" width="122" height="32" rx="16"/></g>
+  <g fill="#435a7b" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1" class="mono"><text x="780" y="54">SOFTWARE</text><text x="657" y="168">WEB</text><text x="907" y="168">APPS</text><text x="780" y="282">DATA</text></g>
+  <path d="M625 79h12m-6 -6v12 M944 244h12m-6 -6v12" stroke="#1d56d8" opacity=".65"/>
 </svg>
