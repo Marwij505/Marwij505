@@ -1,24 +1,15 @@
-# GitHub Banner Only Pack
+# GitHub Cover Only Pack
 
-This package contains only the GitHub profile banner assets.
+This package updates only the SIS project cover used in your GitHub profile README.
 
-## Included files
-- `assets/header-light.svg`
-- `assets/header-light-static.svg`
-- `assets/header-dark.svg`
-- `assets/header-dark-static.svg`
-- `scripts/build_assets.py`
-
-## Current banner text
-- Header label: `MARWIJ505 / MARCELL WIJAYA`
-- Orbit line: `BUILD / EXPLORE / LEARN / FLY`
+## Included file
+- `assets/projects/sis.svg`
 
 ## How to use
-1. Open your `Marwij505` repository.
-2. Replace the four SVG files inside `assets/`.
-3. Replace `scripts/build_assets.py` if you want future regenerations to stay in sync.
-4. Commit and push.
+1. Open your `Marwij505` repository locally.
+2. Replace `assets/projects/sis.svg` with the file from this ZIP.
+3. Commit and push.
 
-## Manual edit
-Yes, you can edit manually.
-Open `scripts/build_assets.py`, then change the text inside the `header()` function.
+## Notes
+- No README edit is required because the filename stays the same: `sis.svg`.
+- This pack updates only the SIS cover, based on the screenshot you shared.
