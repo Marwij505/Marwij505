@@ -71,11 +71,11 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
       </a>
     </td>
     <td width="67%" valign="top">
-      <h3>
+      <strong>
         <a href="https://github.com/Marwij505/campus_app">
           UEU Fasilkom - SIS (Student Information System)
         </a>
-      </h3>
+      </strong>
       <p><strong>Academic Project · In Development</strong></p>
       <p>
         An ongoing redesign of a student information system
