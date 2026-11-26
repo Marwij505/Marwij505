@@ -77,7 +77,6 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
             width="510">
       </a>
       <p><strong>Academic Project · In Development</strong></p>
-      <p><strong>Academic Project · In Development</strong></p>
       <p>
         An ongoing redesign of a student information system
         for the Faculty of Computer Science at Universitas
