@@ -67,40 +67,42 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Marwij505/campus_app">
-        <img src="assets/projects/sis.png"
-            alt="UEU Fasilkom - SIS (Student Information System) screenshot"
-            width="240">
+        <img src="assets/projects/sis.png" alt="UEU Fasilkom SIS screenshot" width="240">
       </a>
     </td>
-
     <td valign="top">
       <h3>
         <a href="https://github.com/Marwij505/campus_app">
           UEU Fasilkom - SIS (Student Information System)
         </a>
       </h3>
-
-      <p><strong>Academic project · In development</strong></p>
-
+      <p><strong>Academic Project · In Development</strong></p>
       <p>
-        A redesign of a student information system for Fakultas Ilmu Komputer,
-        focused on a more engaging student experience and a more maintainable
-        application structure. This project explores student-facing academic
-        workflows such as authentication, student profiles, class schedules,
-        attendance, and academic information, while also building practical
-        experience in Flutter, Dart, and Supabase integration.
+        An ongoing redesign of a student information system
+        for the Faculty of Computer Science at Universitas
+        Esa Unggul, combining modern application development
+        with a distinctive pixel-art-inspired visual identity.
       </p>
-
+      <p><strong>Features &amp; Development Scope:</strong></p>
+      <ul>
+        <li>Student authentication and session management</li>
+        <li>Student profiles and academic information</li>
+        <li>Course schedules and attendance management</li>
+        <li>Academic records and curriculum information</li>
+        <li>Tuition payment simulation</li>
+        <li>Online academic permission services</li>
+        <li>AI-powered academic chatbot (planned)</li>
+      </ul>
       <p>
-        The current direction emphasizes interface polish, structured navigation,
-        and database-backed features, with a distinctive pixel-art inspired visual
-        identity for the login experience.
+        The project emphasizes full-stack application development,
+        software engineering, database integration, user experience,
+        and long-term software maintainability.
       </p>
-
       <p>
-        <img src="https://img.shields.io/badge/Flutter-1f2937?style=flat-square" alt="Flutter">
-        <img src="https://img.shields.io/badge/Dart-1f2937?style=flat-square" alt="Dart">
-        <img src="https://img.shields.io/badge/Supabase-1f2937?style=flat-square" alt="Supabase">
+        <code>Flutter</code>
+        <code>Dart</code>
+        <code>Supabase</code>
+        <code>PostgreSQL</code>
       </p>
     </td>
   </tr>
