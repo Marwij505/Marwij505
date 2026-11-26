@@ -67,10 +67,10 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Marwij505/campus_app">
-        <img src="assets/projects/sis.png" alt="UEU Fasilkom SIS screenshot" width="240">
+        <img src="assets/projects/sis.png" alt="UEU Fasilkom SIS screenshot" width="270">
       </a>
     </td>
-    <td valign="top">
+    <td width="67%" valign="top">
       <h3>
         <a href="https://github.com/Marwij505/campus_app">
           UEU Fasilkom - SIS (Student Information System)
