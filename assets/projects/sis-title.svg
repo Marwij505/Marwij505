@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="510" height="26"
+     viewBox="0 0 510 26">
+
+  <style>
+    text {
+      fill: #0969da;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      text {
+        fill: #58a6ff;
+      }
+    }
+  </style>
+
+  <text x="0" y="20"
+        font-family="Arial, sans-serif"
+        font-size="19"
+        font-weight="700">
+    UEU Fasilkom - SIS (Student Information System)
+  </text>
+
+</svg>
