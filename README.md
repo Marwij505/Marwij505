@@ -8,9 +8,9 @@
 
 # Hi, I'm Marcell 👋
 
-**Marcell Juniar Wijaya · Informatics Student**  
+**Marcell Juniar Wijaya · Informatics Student and Pilot**  
 **Full-Stack Generalist & Data Enthusiast**  
-Universitas Esa Unggul · Bekasi, Indonesia
+Bekasi, West Java, Indonesia
 
 I'm curious about how software, applications, and data work together. I enjoy building useful systems, figuring out what happens behind the interface, and improving the code that makes everything work. This GitHub is where I keep my academic projects, and experiments as I learn.
 
