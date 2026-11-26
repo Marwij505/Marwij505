@@ -65,12 +65,43 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
 
 <table>
   <tr>
-    <td width="35%" valign="middle"><a href="https://github.com/Marwij505/campus_app"><img src="assets/projects/sis.png" alt="Student Information System project cover" width="260"></a></td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Marwij505/campus_app">
+        <img src="assets/projects/sis.png"
+            alt="UEU Fasilkom - SIS (Student Information System) screenshot"
+            width="240">
+      </a>
+    </td>
+
     <td valign="top">
-      <h3><a href="https://github.com/Marwij505/campus_app">UEU Fasilkom - SIS (Student Information System)</a></h3>
-      <sub>Academic project · In development</sub>
-      <p>An ongoing redesign of a student information system, focusing on student-facing workflows, maintainable application structure, and database integration.</p>
-      <p><code>Flutter</code> <code>Dart</code> <code>Supabase</code></p>
+      <h3>
+        <a href="https://github.com/Marwij505/campus_app">
+          UEU Fasilkom - SIS (Student Information System)
+        </a>
+      </h3>
+
+      <p><strong>Academic project · In development</strong></p>
+
+      <p>
+        A redesign of a student information system for Fakultas Ilmu Komputer,
+        focused on a more engaging student experience and a more maintainable
+        application structure. This project explores student-facing academic
+        workflows such as authentication, student profiles, class schedules,
+        attendance, and academic information, while also building practical
+        experience in Flutter, Dart, and Supabase integration.
+      </p>
+
+      <p>
+        The current direction emphasizes interface polish, structured navigation,
+        and database-backed features, with a distinctive pixel-art inspired visual
+        identity for the login experience.
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-1f2937?style=flat-square" alt="Flutter">
+        <img src="https://img.shields.io/badge/Dart-1f2937?style=flat-square" alt="Dart">
+        <img src="https://img.shields.io/badge/Supabase-1f2937?style=flat-square" alt="Supabase">
+      </p>
     </td>
   </tr>
 </table>
