@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
-  <title id="title">Turning curiosity into practical solutions</title>
-  <desc id="desc">Marcell Juniar Wijaya, Informatics Student, Full-Stack Generalist and Data Enthusiast. Four connected technical disciplines: software, applications, data, and web.</desc>
+  <title id="title">Marwij505 / Marcell Wijaya banner</title>
+  <desc id="desc">Banner for Marwij505 / Marcell Wijaya. Orbit words: Build, Explore, Learn, Fly. Four connected technical disciplines: software, web, applications, and data.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1729"/><stop offset="1" stop-color="#142b50"/></linearGradient>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#5b9dff"/></linearGradient>
@@ -8,24 +8,20 @@
   </defs>
   <style>text {font-family: 'Segoe UI',Arial,sans-serif;} .mono {font-family: Consolas,monospace;} 
       .orbit { transform-origin: 780px 163px; animation: spin 28s linear infinite; }
-      .pulse { animation: pulse 5s ease-in-out infinite; }
       @keyframes spin { to { transform: rotate(360deg); } }
-      @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .orbit, .pulse { animation: none !important; } }
+      @media (prefers-reduced-motion: reduce) { .orbit { animation: none !important; } }
     </style>
   <rect x="1" y="1" width="998" height="338" rx="22" fill="url(#bg)" stroke="#2a466d" stroke-width="2"/>
   <rect x="605" y="15" width="380" height="310" rx="17" fill="url(#grid)"/>
   <path d="M30 2H365" stroke="#8bbcff" stroke-width="3" stroke-linecap="round"/>
   <rect x="34" y="28" width="43" height="43" rx="12" fill="url(#blue)"/>
   <text x="55.5" y="56" font-size="19" font-weight="800" text-anchor="middle" fill="#ffffff">MJ</text>
-  <text x="91" y="55" fill="#b7c9e4" font-size="17" font-weight="600" letter-spacing="1.1">MARCELL JUNIAR WIJAYA</text>
+  <text x="91" y="55" fill="#b7c9e4" font-size="17" font-weight="600" letter-spacing="1.1">MARWIJ505 / MARCELL WIJAYA</text>
   <text x="34" y="129" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#f5f8ff">Turning curiosity</text>
   <text x="34" y="186" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#f5f8ff">into practical</text>
   <text x="34" y="243" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#8bbcff">solutions.</text>
   <text x="37" y="276" font-size="19" font-weight="600" fill="#b7c9e4">Full-Stack Generalist &amp; Data Enthusiast</text>
-  <circle cx="43" cy="307" r="5" fill="#22c55e"/><circle class="pulse" cx="43" cy="307" r="9" fill="none" stroke="#22c55e" opacity=".6"/>
-  <text x="58" y="313" font-size="15" fill="#b7c9e4">Open to internship opportunities</text>
-  <!-- Four disciplines connect to a central monogram. -->
+  <text x="37" y="313" font-size="15" fill="#b7c9e4" class="mono">BUILD / EXPLORE / LEARN / FLY</text>
   <g fill="none" stroke="#2a466d" stroke-width="1.5"><circle cx="780" cy="163" r="107"/><circle cx="780" cy="163" r="80" stroke-dasharray="2 6"/>
     <path d="M780 65V114 M674 163H731 M829 163H886 M780 212V261" stroke="#8bbcff" opacity=".7"/>
   </g>

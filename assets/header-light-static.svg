@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
-  <title id="title">Turning curiosity into practical solutions</title>
-  <desc id="desc">Marcell Juniar Wijaya, Informatics Student, Full-Stack Generalist and Data Enthusiast. Four connected technical disciplines: software, applications, data, and web.</desc>
+  <title id="title">Marwij505 / Marcell Wijaya banner</title>
+  <desc id="desc">Banner for Marwij505 / Marcell Wijaya. Orbit words: Build, Explore, Learn, Fly. Four connected technical disciplines: software, web, applications, and data.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8faff"/><stop offset="1" stop-color="#e7efff"/></linearGradient>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#5b9dff"/></linearGradient>
@@ -12,14 +12,12 @@
   <path d="M30 2H365" stroke="#1d56d8" stroke-width="3" stroke-linecap="round"/>
   <rect x="34" y="28" width="43" height="43" rx="12" fill="url(#blue)"/>
   <text x="55.5" y="56" font-size="19" font-weight="800" text-anchor="middle" fill="#ffffff">MJ</text>
-  <text x="91" y="55" fill="#435a7b" font-size="17" font-weight="600" letter-spacing="1.1">MARCELL JUNIAR WIJAYA</text>
+  <text x="91" y="55" fill="#435a7b" font-size="17" font-weight="600" letter-spacing="1.1">MARWIJ505 / MARCELL WIJAYA</text>
   <text x="34" y="129" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#10203a">Turning curiosity</text>
   <text x="34" y="186" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#10203a">into practical</text>
   <text x="34" y="243" font-size="50" letter-spacing="-1.8" font-weight="750" fill="#1d56d8">solutions.</text>
   <text x="37" y="276" font-size="19" font-weight="600" fill="#435a7b">Full-Stack Generalist &amp; Data Enthusiast</text>
-  <circle cx="43" cy="307" r="5" fill="#22c55e"/><circle class="pulse" cx="43" cy="307" r="9" fill="none" stroke="#22c55e" opacity=".6"/>
-  <text x="58" y="313" font-size="15" fill="#435a7b">Open to internship opportunities</text>
-  <!-- Four disciplines connect to a central monogram. -->
+  <text x="37" y="313" font-size="15" fill="#435a7b" class="mono">BUILD / EXPLORE / LEARN / FLY</text>
   <g fill="none" stroke="#c7d8f3" stroke-width="1.5"><circle cx="780" cy="163" r="107"/><circle cx="780" cy="163" r="80" stroke-dasharray="2 6"/>
     <path d="M780 65V114 M674 163H731 M829 163H886 M780 212V261" stroke="#1d56d8" opacity=".7"/>
   </g>
