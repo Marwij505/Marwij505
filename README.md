@@ -52,8 +52,18 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
     <td align="center" width="25%"><img src="assets/icons/display/Dart.svg" alt="" width="42" height="42"><br><sub><strong>Dart</strong></sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%" colspan="2"><img src="assets/icons/display/Supabase.svg" alt="" width="42" height="42"><br><sub><strong>Supabase</strong></sub></td>
-    <td align="center" width="50%" colspan="2"><img src="assets/icons/display/Firebase.svg" alt="" width="42" height="42"><br><sub><strong>Firebase</strong></sub></td>
+    <td align="center" width="25%">
+      <img src="assets/icons/display/Supabase.svg" alt="" width="42" height="42"><br>
+      <sub><strong>Supabase</strong></sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/icons/display/Firebase.svg" alt="" width="42" height="42"><br>
+      <sub><strong>Firebase</strong></sub>
+    </td>
+    <td align="center" width="50%" colspan="2">
+      <img src="assets/icons/display/Vercel.svg" alt="" width="42" height="42"><br>
+      <sub><strong>Vercel</strong></sub>
+    </td>
   </tr>
 </table>
 
@@ -115,13 +125,13 @@ Languages, frameworks, databases, and tools I use or explore in my projects and 
 | [Flowlist](https://github.com/Marwij505/task_management_laravel) | Task management, calendars, statistics, and application logic | `Laravel` `MySQL` `Blade` |
 | [Compass Campus](https://github.com/Marwij505/help_desk) | Educational help desk, study programs, and recommendations | `Python` `Flask` `MySQL` |
 | [Bakery Store](https://github.com/Marwij505/bakery_store) | Store administration, authentication, and role-based access | `Python` `Flask` `MySQL` |
-| [Mobile Development Coursework](https://github.com/Marwij505/marcell-wijaya_kelompok-5_kh002) | Weekly exercises in mobile interfaces, reusable components, and backend integration | `Flutter` `Dart` `Firebase` |
+| [Mobile Development Coursework](https://github.com/Marwij505/marcell-wijaya_kelompok-5_kh002) | Weekly exercises in mobile interfaces, reusable components, backend integration, and web application deployment | `Flutter` `Dart` `Firebase` `Vercel` |
 
 [Browse all repositories ↗](https://github.com/Marwij505?tab=repositories)
 
 ## Currently exploring
 
-I'm expanding my experience with Flutter and Dart, integrating backend services with Supabase and Firebase, and learning more about software architecture, data analysis, and maintainable systems. My projects are a way to put those ideas into practice, one iteration at a time.
+I'm expanding my experience with Flutter and Dart, integrating backend services with Supabase and Firebase, and gaining practical experience in web application deployment using Vercel. I'm also learning more about software architecture, data analysis, and maintainable systems. My projects are a way to put those ideas into practice, one iteration at a time.
 
 ---
 
